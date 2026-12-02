@@ -71,7 +71,7 @@ public class MecanumIMUDrive {
         backLeft = hardwareMap.get(DcMotorEx.class, "lbl");
         backRight = hardwareMap.get(DcMotorEx.class, "rb");
 
-        limelight = hardwareMap.get(Limelight3A.class, "os");
+       // limelight = hardwareMap.get(Limelight3A.class, "os");
 
         // Standard Mecanum reversal (Left side reversed)
         frontLeft.setDirection(DcMotorSimple.Direction.REVERSE);
