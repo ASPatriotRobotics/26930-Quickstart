@@ -20,7 +20,7 @@ public class NewAutonMecanum extends LinearOpMode {
     private CRServo rightIntakeServo = null;
     private CRServo windmillServo = null;
 
-    public final int LAUNCHER_TARGET_VELOCITY = 1440; //2678 RPM
+    public final int LAUNCHER_TARGET_VELOCITY = 1425; //2678 RPM
     public final int LAUNCHER_MIN_VELOCITY = 1400; //2571 RPM
 
     double intakePower=0.5;
@@ -72,8 +72,8 @@ public class NewAutonMecanum extends LinearOpMode {
 
             // STEP 3: Actuate mechanisms to score (Put your servo/motor actions here)
             launcher.setVelocity(LAUNCHER_TARGET_VELOCITY);
-            sleep(2000);
-            windmillServo.setPower(-1);
+            sleep(500);
+            windmillServo.setPower(1);
             intake.setPower(intakePower);
             sleep(5000);
             launcher.setVelocity(0);

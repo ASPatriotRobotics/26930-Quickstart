@@ -37,6 +37,7 @@ public class MecanumIMUDrive {
     // Strafing experiences roller slip; tune this empirically over a 36" test strafe
     public static double STRAFE_TICKS_PER_INCH = 46.20;
 
+
     // Turn & Heading Hold PID Constants
     public static double kP_TURN = 0.024;
     public static double kD_TURN = 0.0025;
@@ -65,10 +66,10 @@ public class MecanumIMUDrive {
         }
 
         // Initialize Motors (Ensure these 4 names match your Robot Configuration)
-        frontLeft = hardwareMap.get(DcMotorEx.class, "left_front_drive");
-        frontRight = hardwareMap.get(DcMotorEx.class, "right_front_drive");
-        backLeft = hardwareMap.get(DcMotorEx.class, "left_back_drive");
-        backRight = hardwareMap.get(DcMotorEx.class, "right_back_drive");
+        frontLeft = hardwareMap.get(DcMotorEx.class, "fl");
+        frontRight = hardwareMap.get(DcMotorEx.class, "fr");
+        backLeft = hardwareMap.get(DcMotorEx.class, "lbl");
+        backRight = hardwareMap.get(DcMotorEx.class, "rb");
 
         limelight = hardwareMap.get(Limelight3A.class, "os");
 
