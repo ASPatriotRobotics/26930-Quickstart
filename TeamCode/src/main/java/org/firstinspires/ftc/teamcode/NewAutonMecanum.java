@@ -78,7 +78,6 @@ public class NewAutonMecanum extends LinearOpMode {
             }
 
 
-
             launcher.setVelocity(0);
             windmillServo.setPower(0);
             intake.setPower(0);
